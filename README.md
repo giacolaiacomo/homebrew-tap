@@ -16,3 +16,4 @@ brew install --cask giacolaiacomo/tap/glancy
 | [glancy](https://github.com/giacolaiacomo/glancy) | Notch app (cask, notarized): agents from Claude Code, Codex and OpenCode, next meeting with Join, now playing, notes and voice notes, system monitor, clipboard history and window tiling. About 18 MB of RAM, local only. |
 
 Formulae build from source on your Mac; the glancy cask installs the notarized app from the release.
+<!-- prova di unione dal telefono, 10 dicembre 2026 -->
