@@ -2,10 +2,10 @@ cask "staysaid" do
   version "0.18.0"
   sha256 "9fe5a553b4ab6f308a092ed68b90bab648b9a0a89cbc865d5c8f1e56dac8f40c"
 
-  url "https://github.com/giacolaiacomo/vocely/releases/download/v#{version}/Staysaid.dmg"
+  url "https://github.com/giacolaiacomo/staysaid/releases/download/v#{version}/Staysaid.dmg"
   name "Staysaid"
   desc "Dictation and meeting transcripts, all on your Mac"
-  homepage "https://github.com/giacolaiacomo/vocely"
+  homepage "https://github.com/giacolaiacomo/staysaid"
 
   auto_updates true
   conflicts_with cask: "vocely"
