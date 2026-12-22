@@ -1,6 +1,6 @@
 cask "vocely" do
-  version "0.16.0"
-  sha256 "415e13107cd14a1af3903fedc92addd8eeba0da02f7352373a9b0ceae011e9d6"
+  version "0.17.0"
+  sha256 "22a3f0fde8e355450a0a54abce0144ccee9feac52ecbf5e4518e81f059f5890e"
 
   url "https://github.com/giacolaiacomo/vocely/releases/download/v#{version}/Vocely.dmg"
   name "Vocely"
