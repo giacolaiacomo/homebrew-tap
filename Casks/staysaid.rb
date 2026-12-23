@@ -8,7 +8,6 @@ cask "staysaid" do
   homepage "https://github.com/giacolaiacomo/staysaid"
 
   auto_updates true
-  conflicts_with cask: "vocely"
   depends_on macos: ">= :sequoia"
   depends_on arch: :arm64
 
@@ -22,7 +21,6 @@ cask "staysaid" do
   ]
 
   caveats <<~EOS
-    Staysaid was called Vocely until version 0.17.
     The first launch walks you through the permissions and downloads the models (about 2.5 GB, once).
     Meeting transcripts are plain Markdown files in ~/Staysaid; uninstalling does not remove them.
   EOS
