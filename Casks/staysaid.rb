@@ -1,6 +1,6 @@
 cask "staysaid" do
-  version "0.21.0"
-  sha256 "eb9155baa6f602c1992f767dd9fb8a0ebd2931777c3bee051bed6e48460a0932"
+  version "0.22.0"
+  sha256 "9fc95722107a164af16520f21fc2bee24239ebf36b5d38b79c1f7e7c75ac1c04"
 
   url "https://github.com/giacolaiacomo/staysaid/releases/download/v#{version}/Staysaid.dmg"
   name "Staysaid"
@@ -13,11 +13,11 @@ cask "staysaid" do
 
   app "Staysaid.app"
 
-  uninstall quit: "it.gianlucola.vocely"
+  uninstall quit: "it.gianlucola.staysaid"
 
   zap trash: [
     "~/Library/Application Support/Staysaid",
-    "~/Library/Preferences/it.gianlucola.vocely.plist",
+    "~/Library/Preferences/it.gianlucola.staysaid.plist",
   ]
 
   caveats <<~EOS
