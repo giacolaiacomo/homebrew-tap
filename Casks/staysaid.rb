@@ -16,7 +16,7 @@ cask "staysaid" do
   uninstall quit: "it.gianlucola.vocely"
 
   zap trash: [
-    "~/Library/Application Support/Vocely",
+    "~/Library/Application Support/Staysaid",
     "~/Library/Preferences/it.gianlucola.vocely.plist",
   ]
 
