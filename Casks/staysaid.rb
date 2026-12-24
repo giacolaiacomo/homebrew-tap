@@ -1,6 +1,6 @@
 cask "staysaid" do
-  version "0.25.0"
-  sha256 "51c9fba99b48ddfadea92e2a069297312449583c753236c08abfc9cbf17ef196"
+  version "0.25.1"
+  sha256 "963b5dee6de92af97f544a0bcd41b95414fa14adf1a95fa500820a1a089cf625"
 
   url "https://github.com/giacolaiacomo/staysaid/releases/download/v#{version}/Staysaid.dmg"
   name "Staysaid"
